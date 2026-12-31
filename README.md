@@ -85,29 +85,29 @@ The file is created at `build/app/outputs/flutter-apk/app-release.apk`.
 
 ## 📱 Application Screenshots
 
-### 1. Splash Screen
-![Splash Screen](screenshots/01-splash-screen.png)
+### Splash Screen
+![SpendWise Splash Screen](screenshots/01-splash-screen.png)
 
-### 2. Login Screen
-![Login Screen](screenshots/02-login-screen.png)
+### Login
+![SpendWise Login Screen](screenshots/02-login-screen.png)
 
-### 3. Sign Up Screen
-![Sign Up Screen](screenshots/03-sign-up-screen.png)
+### Sign Up
+![SpendWise Sign Up Screen](screenshots/03-sign-up-screen.png)
 
-### 4. Dashboard
-![Dashboard](screenshots/04-dashboard-overview.png)
+### Dashboard
+![SpendWise Dashboard](screenshots/04-dashboard-overview.png)
 
-### 5. Expense List
-![Expense List](screenshots/05-expense-list.png)
+### Expense List
+![SpendWise Expense List](screenshots/05-expense-list.png)
 
-### 6. Add Expense
-![Add Expense](screenshots/06-add-expense.png)
+### Add Expense
+![SpendWise Add Expense](screenshots/06-add-expense.png)
 
-### 7. Monthly Budget
-![Monthly Budget](screenshots/07-monthly-budget.png)
+### Monthly Budget
+![SpendWise Monthly Budget](screenshots/07-monthly-budget.png)
 
-### 8. Spending Insights
-![Spending Insights](screenshots/08-spending-insights.png)
+### Spending Insights
+![SpendWise Spending Insights](screenshots/08-spending-insights.png)
 
-### 9. Monthly Spending Chart
-![Monthly Spending Chart](screenshots/09-monthly-spending-chart.png)
+### Monthly Spending Chart
+![SpendWise Monthly Spending Chart](screenshots/09-monthly-spending-chart.png)
