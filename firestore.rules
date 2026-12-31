@@ -1,0 +1,32 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // The user's own document (holds the monthly budget)
+    match /users/{userId} {
+      allow read: if request.auth != null && request.auth.uid == userId;
+      allow create, update: if request.auth != null
+        && request.auth.uid == userId
+        && request.resource.data.keys().hasOnly(['monthlyBudget'])
+        && request.resource.data.monthlyBudget is number
+        && request.resource.data.monthlyBudget >= 0
+        && request.resource.data.monthlyBudget <= 100000000;
+      allow delete: if false;
+    }
+
+    // Each user can only touch their own expenses
+    match /users/{userId}/expenses/{expenseId} {
+      allow read, delete: if request.auth != null && request.auth.uid == userId;
+
+      allow create, update: if request.auth != null
+        && request.auth.uid == userId
+        && request.resource.data.title is string
+        && request.resource.data.title.size() > 0
+        && request.resource.data.title.size() <= 100
+        && request.resource.data.amount is number
+        && request.resource.data.amount > 0
+        && request.resource.data.category is string
+        && request.resource.data.date is timestamp;
+    }
+  }
+}
